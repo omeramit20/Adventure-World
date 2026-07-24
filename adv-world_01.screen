@@ -1,0 +1,39 @@
+LWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+W                  W                                                           W  
+W                  W                                                           W
+W                  W                                                           W 
+W                  W                                                           W 
+W                  W                                                           W
+W                  W                                                           W
+W@        \        ?                         WWWWWWWWWWWWWWWWWWWWWWWW     WWWWWW
+WWWWWWWWWWWWWWWWWWWW             WWWWWWWWWWWWW                                 W
+W                                W           W                                 W
+W                                W           W                                 W
+W                                W     5     W                 WWWWWWWWWWWWWWWWW
+W                                W           W                 W               W
+W                                W           W              WWWW        \      W   
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW              W                  W
+W          W                  ?              W              W                  W
+W          W                  W              *              W   WWWWWWWWWWWWWWWW
+W          *                  W###           *        WWWWWWW      W           W
+W          W                  W              *        W            W    \      W     
+W          W                  W              W        W            W           W
+W          WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW           W            W
+W           !                                         ?       WWWW             W
+W          WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW                W
+W7           !                                                                9W
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+START_POS:2,23
+END_POS:77,23
+DOOR_7_DEST:0
+DOOR_7_KEYS:0
+DOOR_7_LINKED:0
+DOOR_5_DEST:2
+DOOR_5_KEYS:0
+DOOR_5_LINKED:0
+DOOR_9_DEST:99
+DOOR_9_KEYS:2
+DOOR_9_LINKED:1
+DOOR_9_SWITCHES:0,1,2
+DOOR_9_COMB:1,1,0
+IS_DARK:0
